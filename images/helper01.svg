@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="年末の居間で、エプロン姿のヘルパーさんがテーブルを布巾で拭き、その横でいすに座ったおばあさんがにこにこと見守っているイラスト。窓の外には冬の阿蘇の山、壁には12月のカレンダー">
+  <!-- 壁と床 -->
+  <rect width="800" height="450" rx="24" fill="#fbf4e8"/>
+  <rect y="310" width="800" height="140" fill="#ecdcc0"/>
+  <path d="M0 310 H800" stroke="#dcc8a6" stroke-width="3"/>
+  <path d="M0 365 H800 M0 412 H800" stroke="#e2d0b0" stroke-width="2"/>
+
+  <!-- 窓：冬の阿蘇 -->
+  <rect x="540" y="44" width="210" height="160" rx="10" fill="#e6eef2" stroke="#c9a77a" stroke-width="6"/>
+  <path d="M543 170 L556 140 L564 148 L572 128 L580 138 L588 120 L597 134 L606 126 L616 142 Q636 132 656 128 Q674 124 688 116 Q698 112 706 118 Q724 130 738 144 Q744 148 747 150 V201 H543Z" fill="#b7c2b8"/>
+  <path d="M543 178 Q640 166 747 176 V201 H543Z" fill="#d9c79f"/>
+  <circle cx="600" cy="84" r="14" fill="#f8e3b0" opacity=".9"/>
+  <path d="M645 44 V204 M540 124 H750" stroke="#c9a77a" stroke-width="5"/>
+
+  <!-- 12月のカレンダー -->
+  <rect x="96" y="58" width="96" height="116" rx="6" fill="#ffffff" stroke="#e2c9a0" stroke-width="3"/>
+  <rect x="96" y="58" width="96" height="30" rx="6" fill="#d98a6a"/>
+  <rect x="96" y="80" width="96" height="8" fill="#d98a6a"/>
+  <text x="144" y="80" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#ffffff">12</text>
+  <g fill="#e2d6c4">
+    <rect x="108" y="100" width="12" height="10" rx="2"/><rect x="126" y="100" width="12" height="10" rx="2"/><rect x="144" y="100" width="12" height="10" rx="2"/><rect x="162" y="100" width="12" height="10" rx="2"/>
+    <rect x="108" y="118" width="12" height="10" rx="2"/><rect x="126" y="118" width="12" height="10" rx="2"/><rect x="144" y="118" width="12" height="10" rx="2"/><rect x="162" y="118" width="12" height="10" rx="2"/>
+    <rect x="108" y="136" width="12" height="10" rx="2"/><rect x="126" y="136" width="12" height="10" rx="2"/><rect x="144" y="136" width="12" height="10" rx="2"/>
+  </g>
+  <circle cx="168" cy="141" r="8" fill="none" stroke="#6aa57a" stroke-width="2.5"/>
+
+  <!-- 床の影 -->
+  <ellipse cx="400" cy="404" rx="300" ry="16" fill="#2f6f5e" opacity=".08"/>
+
+  <!-- いす -->
+  <rect x="150" y="226" width="16" height="112" rx="6" fill="#b38b5e"/>
+  <rect x="150" y="292" width="120" height="18" rx="6" fill="#c9a77a"/>
+  <rect x="160" y="310" width="12" height="80" rx="4" fill="#b38b5e"/>
+  <rect x="252" y="310" width="12" height="80" rx="4" fill="#b38b5e"/>
+
+  <!-- おばあさん（左・いす） -->
+  <path d="M172 298 L170 226 Q212 206 254 226 L252 298Z" fill="#c7b0d6"/>
+  <path d="M212 218 L212 298" stroke="#b39bc4" stroke-width="3"/>
+  <circle cx="212" cy="254" r="3" fill="#fff"/><circle cx="212" cy="274" r="3" fill="#fff"/>
+  <path d="M190 298 L196 340 L250 340 L258 298Z" fill="#9c8b7a"/>
+  <rect x="198" y="338" width="16" height="48" rx="6" fill="#9c8b7a"/>
+  <rect x="232" y="338" width="16" height="48" rx="6" fill="#9c8b7a"/>
+  <ellipse cx="204" cy="388" rx="14" ry="6" fill="#8a6a50"/>
+  <ellipse cx="242" cy="388" rx="14" ry="6" fill="#8a6a50"/>
+  <circle cx="212" cy="154" r="13" fill="#d9d3cd"/>
+  <path d="M182 182 Q180 154 212 154 Q244 154 242 182 L240 196 L184 196Z" fill="#d9d3cd"/>
+  <circle cx="212" cy="184" r="29" fill="#ffe3cc"/>
+  <path d="M183 180 Q186 154 212 156 Q238 154 241 180 Q226 166 210 167 Q194 168 183 180Z" fill="#d9d3cd"/>
+  <path d="M197 187 q6 -7 12 0 M215 187 q6 -7 12 0" fill="none" stroke="#5a3a2a" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="193" cy="196" r="5.5" fill="#f4a6a0" opacity=".6"/>
+  <circle cx="231" cy="196" r="5.5" fill="#f4a6a0" opacity=".6"/>
+  <path d="M204 200 q8 7 16 0" fill="none" stroke="#c0705a" stroke-width="3" stroke-linecap="round"/>
+  <!-- 手（ひざの上） -->
+  <ellipse cx="222" cy="296" rx="12" ry="8" fill="#ffe3cc"/>
+
+  <!-- 会話のハート -->
+  <path transform="translate(300 150) scale(0.8)" d="M0 6 C-10 -4 -20 6 -10 16 L0 26 L10 16 C20 6 10 -4 0 6Z" fill="#f4a6a0"/>
+  <path transform="translate(284 124) scale(0.45)" d="M0 6 C-10 -4 -20 6 -10 16 L0 26 L10 16 C20 6 10 -4 0 6Z" fill="#f4c2bd"/>
+
+  <!-- ヘルパーさん（右・立ち姿） -->
+  <rect x="512" y="316" width="22" height="72" rx="8" fill="#5f7f8f"/>
+  <rect x="546" y="316" width="22" height="72" rx="8" fill="#5f7f8f"/>
+  <ellipse cx="522" cy="390" rx="16" ry="6" fill="#f4ead8" stroke="#d6cbbd" stroke-width="2"/>
+  <ellipse cx="558" cy="390" rx="16" ry="6" fill="#f4ead8" stroke="#d6cbbd" stroke-width="2"/>
+  <path d="M500 326 L496 222 Q540 200 584 222 L580 326Z" fill="#8fbf9f"/>
+  <!-- エプロン -->
+  <path d="M512 238 Q540 230 568 238 L574 326 L506 326Z" fill="#f6efe2"/>
+  <path d="M512 238 L520 214 M568 238 L560 214" stroke="#f6efe2" stroke-width="6" stroke-linecap="round"/>
+  <rect x="526" y="276" width="28" height="20" rx="4" fill="none" stroke="#e2c9a0" stroke-width="2.5"/>
+  <!-- 腕：テーブルへ伸ばして拭く -->
+  <path d="M502 236 Q470 262 446 284" fill="none" stroke="#8fbf9f" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="440" cy="288" r="10" fill="#ffe3cc"/>
+  <!-- 頭 -->
+  <path d="M512 174 Q510 142 540 144 Q570 142 568 174 L566 190 L514 190Z" fill="#5a3a2a"/>
+  <circle cx="574" cy="170" r="12" fill="#5a3a2a"/>
+  <circle cx="540" cy="180" r="29" fill="#ffe3cc"/>
+  <path d="M511 174 Q514 146 540 148 Q566 146 569 174 Q556 158 536 160 Q520 162 511 174Z" fill="#5a3a2a"/>
+  <path d="M514 160 Q540 140 566 160" fill="none" stroke="#d98a6a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M525 183 q6 -7 12 0 M543 183 q6 -7 12 0" fill="none" stroke="#5a3a2a" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="521" cy="192" r="5.5" fill="#f4a6a0" opacity=".6"/>
+  <circle cx="559" cy="192" r="5.5" fill="#f4a6a0" opacity=".6"/>
+  <path d="M532 196 q8 7 16 0" fill="none" stroke="#c0705a" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- テーブル -->
+  <rect x="300" y="294" width="200" height="14" rx="5" fill="#c9a77a"/>
+  <rect x="300" y="294" width="200" height="5" rx="3" fill="#d8bb92"/>
+  <rect x="318" y="308" width="12" height="82" rx="4" fill="#b38b5e"/>
+  <rect x="470" y="308" width="12" height="82" rx="4" fill="#b38b5e"/>
+  <!-- 布巾ときらきら -->
+  <rect x="418" y="284" width="34" height="11" rx="4" fill="#a9cbe0"/>
+  <g stroke="#f2c14e" stroke-width="3" stroke-linecap="round">
+    <path d="M384 268 v12 M378 274 h12"/>
+    <path d="M410 256 v8 M406 260 h8"/>
+    <path d="M360 280 v8 M356 284 h8"/>
+  </g>
+  <!-- 湯のみ -->
+  <path d="M322 272 L326 294 L344 294 L348 272Z" fill="#ffffff" stroke="#e2c9a0" stroke-width="2.5"/>
+  <path d="M330 264 q-4 -6 0 -12 M340 264 q4 -6 0 -12" fill="none" stroke="#d6cbbd" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- バケツ -->
+  <path d="M610 352 L616 396 L660 396 L666 352Z" fill="#a9cbe0" stroke="#8fb4cc" stroke-width="3"/>
+  <path d="M612 352 Q638 324 664 352" fill="none" stroke="#8fb4cc" stroke-width="3"/>
+  <ellipse cx="638" cy="352" rx="28" ry="6" fill="#d8eaf4" stroke="#8fb4cc" stroke-width="2"/>
+</svg>
